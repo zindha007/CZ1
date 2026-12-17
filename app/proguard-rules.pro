@@ -1,0 +1,1 @@
+# ChargeZ ProGuard rules
